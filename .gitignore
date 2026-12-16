@@ -53,9 +53,11 @@ __pycache__/
 /out/figshare/
 /out/main_figure/
 /out/gencode_release_compare/
+/out/figure/
 
 # Untracked files larger than 10 MB
 /out/enrichment_analysis/transcript_go_association/all_transcript_go_relation_quickgo.tsv.gz
 /out/enrichment_analysis/transcript_go_association/all_transcript_go_relation_quickgo_only_exp_evidence.tsv.gz
 /out/enrichment_analysis/transcript_go_association/transcript_go_association.txt
 /out/enrichment_analysis/transcript_go_association/transcript_go_association_exp_evidence.txt
+/out/GENCODE_FANTOMCAT_comparison/GENCODE_v49_FANTOMCAT_lv4_stringent_comparison_v261212.tsv

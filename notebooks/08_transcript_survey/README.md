@@ -1,10 +1,3 @@
-# Specific Transcripts Research
+# Transcript Survey
 
-- これまでの jupyter notebook で得られた結果から、特定の transcript - CRE relationship について、調べていくディレクトリ
-
-&nbsp;
-
-## Rule
-
-1. notebook 名は、`{transcript list}_{transcript}_{CRE}.ipynb` にしておく
-2. 
+- [lncRNA をざっくり分類した notebook list](../06_transcript_characterization/) の後、[up5p_lncRNA_intersect.ipynb](../09_visualization/09_07_up5p_lncRNA_intersect.ipynb) 絞り込まれた転写産物のリストをここで詳細に調べる
