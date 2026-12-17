@@ -1,0 +1,10 @@
+##description: evidence-based annotation of the human genome (GRCh38), version 49 (Ensembl 115)
+##provider: GENCODE
+##contact: gencode-help@ebi.ac.uk
+##format: gtf
+##date: 2025-07-08
+chr5	HAVANA	transcript	172771627	172772885	.	+	.	gene_id "ENSG00000253736.6"; transcript_id "ENST00000792668.1"; gene_type "lncRNA"; gene_name "ENSG00000253736"; transcript_type "lncRNA"; transcript_name "ENST00000792668"; level 2; tag "basic"; tag "TAGENE"; havana_gene "OTTHUMG00000163303.3";
+chr5	HAVANA	exon	172771627	172772036	.	+	.	gene_id "ENSG00000253736.6"; transcript_id "ENST00000792668.1"; gene_type "lncRNA"; gene_name "ENSG00000253736"; transcript_type "lncRNA"; transcript_name "ENST00000792668"; exon_number 1; exon_id "ENSE00004174835.1"; level 2; tag "basic"; tag "TAGENE"; havana_gene "OTTHUMG00000163303.3";
+chr5	HAVANA	exon	172772224	172772885	.	+	.	gene_id "ENSG00000253736.6"; transcript_id "ENST00000792668.1"; gene_type "lncRNA"; gene_name "ENSG00000253736"; transcript_type "lncRNA"; transcript_name "ENST00000792668"; exon_number 2; exon_id "ENSE00004174830.1"; level 2; tag "basic"; tag "TAGENE"; havana_gene "OTTHUMG00000163303.3";
+chr5	HAVANA	transcript	172771836	172772825	.	-	.	gene_id "ENSG00000289170.2"; transcript_id "ENST00000792518.1"; gene_type "lncRNA"; gene_name "ENSG00000289170"; transcript_type "lncRNA"; transcript_name "ENST00000792518"; level 2; tag "TAGENE";
+chr5	HAVANA	exon	172771836	172772825	.	-	.	gene_id "ENSG00000289170.2"; transcript_id "ENST00000792518.1"; gene_type "lncRNA"; gene_name "ENSG00000289170"; transcript_type "lncRNA"; transcript_name "ENST00000792518"; exon_number 1; exon_id "ENSE00004174537.1"; level 2; tag "TAGENE";
