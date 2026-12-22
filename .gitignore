@@ -53,7 +53,7 @@ __pycache__/
 /out/figshare/
 /out/main_figure/
 /out/gencode_release_compare/
-/out/figure/
+/out/figure/*
 
 # Untracked files larger than 10 MB
 /out/enrichment_analysis/transcript_go_association/all_transcript_go_relation_quickgo.tsv.gz
