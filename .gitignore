@@ -15,6 +15,7 @@ pyrightconfig.json
 /Data/quantification/
 /Data/metadata/metadata_geofetch/
 /Data/metadata/metadata_atacseq/
+/Data/codex/
 
 # Pipeline outputs (hundreds of GB)
 /out/salmon_gencode_result/
