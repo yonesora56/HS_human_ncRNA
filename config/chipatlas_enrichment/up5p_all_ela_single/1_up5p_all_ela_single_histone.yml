@@ -11,7 +11,7 @@ title: up5p_all_cre_ela_histone
 result_basename: up5p_all_cre_ela_histone
 
 desc_a: up5p_all_cre_ela
-desc_b: fantabio_all_cre_pla_gencode_transcript_linked
+desc_b: fantabio_all_cre_pla_gencode_transcript_linked # not pla but ela (file is correct)
 
 genome: hg38
 cell_class: "All cell types"

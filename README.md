@@ -8,46 +8,10 @@
 
 &nbsp;
 
-# HS human ncRNA Code Repository
+# Heat stress-related human long non-coding RNA (lncRNA) Code Repository
 
-## Included Files
+&nbsp;
 
-- `notebooks/`, `scripts/`, `Tools/`, `Workflow/`, `config/`
-- `Data/document`, `Data/curation`, `Data/GEOfinder`, `Data/qrcode`, `Data/README.md`
-- `Data/metadata/`, except `metadata_geofetch` and `metadata_atacseq`
-- `out/figshare`, `out/metascape`, `out/transcript_survey`, `out/GENCODE_FANTOMCAT_comparison`, `out/simona`, `out/test`
-- `.devcontainer/` (Development Container)
+## Related figshare files
 
 
-
-## Data kept outside the repository
-
-The following directories stay on the local machine and are excluded from Git. GitHub's per-file limit is 100 MB, so these contents cannot be uploaded as they are.
-
-Input data (`Data/`, about 86 GB in total):
-
-- `Data/proteomics/` about 33 GB
-- `Data/Database/` about 31 GB (GENCODE, FANTOM, and others)
-- `Data/HNscore/` about 19 GB
-- `Data/quantification/` about 3.2 GB
-- `Data/metadata/metadata_geofetch/` about 1.3 GB
-- `Data/metadata/metadata_atacseq/` about 306 MB
-
-Analysis outputs (`out/`, about 267 GB in total):
-
-- `out/salmon_gencode_result/` about 167 GB
-- `out/ENCODE_rE2G/` about 64 GB
-- `out/fantabio/` about 17 GB
-- `out/transcript_classification/` about 14 GB
-- `out/proseq_test/` about 4.2 GB
-- `out/HiC/` about 2.7 GB
-- `out/ChIP-Atlas_diff/` about 1.2 GB
-- `out/fastp_result/` about 323 MB
-- `out/ChIP-Atlas_enrichment/` about 135 MB
-
-Archives and indexes are also excluded from Git.
-
-- `Archive/` about 70 GB
-- `index/` about 4.2 GB
-
-After cloning, place the large contents above at the same paths before rerunning notebooks and workflows. The excluded paths are listed in [.gitignore](.gitignore).
